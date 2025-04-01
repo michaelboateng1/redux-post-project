@@ -1,7 +1,17 @@
-import React from "react";
+import AllPosts from "./components/AllPosts";
+import AddPost from "./components/AddPost";
 
 const App = () => {
-  return <div>App</div>;
+  return (
+    <>
+      <header>
+        <AddPost />
+      </header>
+      <main>
+        <AllPosts />
+      </main>
+    </>
+  );
 };
 
 export default App;
