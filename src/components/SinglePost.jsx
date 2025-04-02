@@ -9,8 +9,6 @@ const SinglePost = ({ title, content, author, timeStamp }) => {
     setIsShowContent(!isShowContent);
   };
 
-  // console.log(author);
-
   return (
     <section className="post" onClick={hundleShowContent}>
       <h2 className="title">{title}</h2>

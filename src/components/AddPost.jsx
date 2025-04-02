@@ -1,4 +1,3 @@
-import { nanoid } from "@reduxjs/toolkit";
 import { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { addPost } from "../features/posts/postsSlice";
@@ -17,30 +16,18 @@ const AddPost = () => {
     e.preventDefault();
 
     if (verifyPost) {
-      dispatch(
-        addPost({
-          id: nanoid(),
-          title,
-          content,
-          author,
-          timeStamp: `${new Date().toDateString()} ${new Date().toLocaleTimeString()} `,
-        })
-      );
+      dispatch(addPost(title, content, author));
       setTitle("");
       setContent("");
       setAuthor("");
     }
   };
 
-  const hundleAuthourChange = (e) => {
-    setAuthor(e.target.value);
-  };
-
   return (
     <form onSubmit={hundleSubmit}>
       <div className="input-container">
         <label htmlFor="author">Author: </label>
-        <select name="author" id="author" onChange={hundleAuthourChange}>
+        <select name="author" id="author" onChange={(e) => setAuthor(e.target.value)}>
           <option value=""></option>
           {authors.map((author) => {
             return (
