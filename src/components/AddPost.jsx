@@ -9,11 +9,16 @@ const AddPost = () => {
   const [title, setTitle] = useState("");
   const [content, setContent] = useState("");
 
+  const verifyPost = Boolean(title) && Boolean(content);
+
   const hundleSubmit = (e) => {
     e.preventDefault();
-    dispatch(addPost({ id: nanoid(), title, content }));
-    setTitle("");
-    setContent("");
+
+    if (verifyPost) {
+      dispatch(addPost({ id: nanoid(), title, content }));
+      setTitle("");
+      setContent("");
+    }
   };
 
   return (
@@ -27,7 +32,9 @@ const AddPost = () => {
         <textarea name="content" id="content" placeholder="Enter your post content here..." value={content} onChange={(e) => setContent(e.target.value)}></textarea>
       </div>
 
-      <button type="submit">Add Post</button>
+      <button type="submit" disabled={!verifyPost}>
+        Add Post
+      </button>
     </form>
   );
 };
