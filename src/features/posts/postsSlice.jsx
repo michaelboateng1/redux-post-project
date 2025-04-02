@@ -1,13 +1,15 @@
-import { createSlice, nanoid } from "@reduxjs/toolkit";
+import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = [
   {
     id: 1,
+    timeStamp: `${new Date().toDateString()} ${new Date().toLocaleTimeString()} `,
     title: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Corrupti, ea!",
     content: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempora nostrum, voluptates eligendi mollitia sit obcaecati itaque, libero reiciendis, unde rerum eum! Possimus repellendus architecto quibusdam nisi earum, iure inventore ipsam maiores, tenetur et nobis dolor? Quo aliquid, velit tenetur porro dicta officia eaque distinctio rem doloribus accusantium corporis pariatur unde.",
   },
   {
     id: 2,
+    timeStamp: `${new Date().toDateString()} ${new Date().toLocaleTimeString()} `,
     title: "Lorem ipsum dolor sit amet consectetur adipisicing elit.",
     content: "Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam necessitatibus similique repellendus odit veniam reiciendis repellat vero, dignissimos eveniet dolor sed officiis, adipisci optio rerum.",
   },

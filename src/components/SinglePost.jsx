@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const SinglePost = ({ title, content, author }) => {
+const SinglePost = ({ title, content, author, timeStamp }) => {
   const [isShowContent, setIsShowContent] = useState(false);
 
   let shortContent = `${content.substring(0, 100)}...`;
@@ -17,6 +17,7 @@ const SinglePost = ({ title, content, author }) => {
       <p className="content">{isShowContent ? content : shortContent}</p>
       <p className="post-details">
         <span>post by {author || "Anonymous User"}</span>
+        <span>{timeStamp}</span>
       </p>
     </section>
   );

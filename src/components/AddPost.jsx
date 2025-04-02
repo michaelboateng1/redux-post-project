@@ -17,7 +17,15 @@ const AddPost = () => {
     e.preventDefault();
 
     if (verifyPost) {
-      dispatch(addPost({ id: nanoid(), title, content, author }));
+      dispatch(
+        addPost({
+          id: nanoid(),
+          title,
+          content,
+          author,
+          timeStamp: `${new Date().toDateString()} ${new Date().toLocaleTimeString()} `,
+        })
+      );
       setTitle("");
       setContent("");
       setAuthor("");
