@@ -43,3 +43,16 @@ h1 {
   padding: 20px;
   font-style: oblique;
 }
+
+.post-details {
+  width: 100%;
+  display: flex;
+  gap: 2em;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  font-size: 0.8rem;
+  font-family: cursive;
+  font-style: italic;
+  font-weight: bold;
+}

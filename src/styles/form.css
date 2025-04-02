@@ -24,7 +24,8 @@ label {
 }
 
 input,
-textarea {
+textarea,
+select {
   padding: 1em;
   border: none;
   outline: none;
