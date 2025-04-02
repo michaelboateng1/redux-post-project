@@ -35,7 +35,7 @@ select {
   font-family: inherit;
 }
 
-button {
+.submitBtn {
   display: block;
   width: 50%;
   margin: 0 auto;
@@ -47,6 +47,6 @@ button {
   border: none;
 }
 
-button:active {
+.submitBtn:active {
   background-color: hsl(16, 100%, 80%);
 }

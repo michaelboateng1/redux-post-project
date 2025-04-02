@@ -47,7 +47,7 @@ const AddPost = () => {
         <textarea name="content" id="content" placeholder="Enter your post content here..." value={content} onChange={(e) => setContent(e.target.value)}></textarea>
       </div>
 
-      <button type="submit" disabled={!verifyPost}>
+      <button type="submit" className="submitBtn" disabled={!verifyPost}>
         Add Post
       </button>
     </form>

@@ -56,3 +56,27 @@ h1 {
   font-style: italic;
   font-weight: bold;
 }
+
+.reaction-container {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 1em;
+  padding: 10px 20px;
+}
+
+.reactionBtn {
+  padding: 10px;
+  background-color: transparent;
+  font-size: larger;
+  border: none;
+  min-width: 48px;
+  min-height: 48px;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  color: inherit;
+  font-family: inherit;
+}

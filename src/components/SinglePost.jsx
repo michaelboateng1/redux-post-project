@@ -1,22 +1,14 @@
-import { useState } from "react";
+import ReactionsBtns from "./ReactionsBtns";
+import PostDetails from "./PostDetails";
+import Content from "./Content";
 
-const SinglePost = ({ title, content, author, timeStamp }) => {
-  const [isShowContent, setIsShowContent] = useState(false);
-
-  let shortContent = `${content.substring(0, 100)}...`;
-
-  const hundleShowContent = () => {
-    setIsShowContent(!isShowContent);
-  };
-
+const SinglePost = ({ title, content, author, timeStamp, reactions, id }) => {
   return (
-    <section className="post" onClick={hundleShowContent}>
+    <section className="post">
       <h2 className="title">{title}</h2>
-      <p className="content">{isShowContent ? content : shortContent}</p>
-      <p className="post-details">
-        <span>post by {author || "Anonymous User"}</span>
-        <span>{timeStamp}</span>
-      </p>
+      <Content content={content} />
+      <PostDetails author={author} timeStamp={timeStamp} />
+      <ReactionsBtns reactions={reactions} id={id} />
     </section>
   );
 };
